@@ -35,3 +35,7 @@ GitHub 03｜第三部｜用卡片編號、筆記序列、交叉連結，把想�
 - `links/cross-links.md`：交叉連結索引
 - `docs/card-numbering.md`：卡片編號規則
 - `docs/llm-workflow.md`：LLM 輔助卡片盒工作流
+
+## 授權
+
+本 Repo 以 CC BY 4.0 授權釋出。你可以分享、改作與延伸，請保留出處。
